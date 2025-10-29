@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carnicería El Negro — Carnes y Carnitas</title>
+  <meta name="description" content="Carnicería El Negro - Cortes frescos, carnitas tradicionales y servicio a domicilio." />
+  <style>
+    /* --- Reset y variables --- */
+    :root{
+      --brand:#7a0f0f; /* vino */
+      --accent:#ff9a1c; /* naranja CTA */
+      --muted:#f4f4f6;
+      --text:#1f1f1f;
+      --card-border:rgba(0,0,0,0.06);
+      --radius:14px;
+      --container:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--text);line-height:1.45;background:var(--muted);
+    }
+    .wrap{max-width:var(--container);margin:0 auto;padding:20px}
+
+    /* --- Header --- */
+    header{background:#fff;border-bottom:1px solid var(--card-border);position:sticky;top:0;z-index:40}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{font-weight:800;color:var(--brand);font-size:1.25rem}
+    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    nav a{color:var(--text);text-decoration:none;font-weight:600}
+    .cta-wsp{background:var(--brand);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* --- Hero banner --- */
+    .hero{height:56vh;min-height:420px;background-image:url('images/hero.jpg');background-size:cover;background-position:center;border-radius:12px;margin:18px 0;position:relative;overflow:hidden}
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.45));}
+    .hero-content{position:relative;z-index:2;color:#fff;padding:36px;display:flex;flex-direction:column;gap:12px;max-width:720px}
+    .hero h1{font-size:2.25rem;margin:0;letter-spacing:-0.02em}
+    .hero p{opacity:0.95}
+    .hero .buttons{display:flex;gap:12px;margin-top:8px}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.secondary{background:transparent;border:2px solid rgba(255,255,255,0.15)}
+
+    /* --- Sections --- */
+    section{padding:36px 0}
+    h2.section-title{font-size:1.5rem;color:var(--brand);margin-bottom:18px}
+
+    /* --- Productos grid --- */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .product{background:#fff;border-radius:12px;padding:12px;border:1px solid var(--card-border);display:flex;flex-direction:column;gap:10px}
+    .product img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .product h3{margin:0;font-size:1.05rem;color:var(--brand)}
+    .product p{margin:0;color:#555;font-size:0.95rem}
+    .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+    .price{font-weight:800}
+
+    /* --- Cards for carnitas/res special --- */
+    .specials{display:grid;grid-template-columns:1.1fr 0.9fr;gap:18px}
+    .specials .card{background:#fff;padding:18px;border-radius:12px;border:1px solid var(--card-border)}
+    .specials img{width:100%;height:320px;object-fit:cover;border-radius:10px}
+
+    /* --- Contact y footer --- */
+    .contact-grid{display:grid;grid-template-columns:1fr 340px;gap:18px}
+    .map{height:300px;border-radius:10px;border:1px solid var(--card-border);overflow:hidden}
+    footer{padding:18px 0;text-align:center;color:#666;font-size:0.95rem}
+
+    /* --- Responsive --- */
+    @media (max-width:900px){
+      .specials{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner wrap">
+      <div class="brand">
+        <img src="carniceria\logo.jpg" alt="Logo Carnicería El Negro" width="56" height="56" style="border-radius:8px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,0.12)"/>
+        <div>
+          <div class="logo">Carnicería <span style="color:var(--text)">El Negro</span></div>
+          <div style="font-size:12px;color:#666;margin-top:3px">Cortes frescos · Carnitas · Servicio a domicilio</div>
+        </div>
+      </div>
+
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#carnitas">Carnitas</a></li>
+          <li><a href="#domicilio">Domicilio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta-wsp" href="https://wa.me/+5244611151927" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero de la carnicería">
+<img src="carniceria\el negro.png" alt="el negro" />
+
+      <div class="hero-content">
+        <h1>Carnicería <strong>El Negro</strong></h1>
+        <p>Las mejores carnes y nuestras famosas <strong>carnitas</strong> hechas al estilo tradicional. Calidad y frescura en cada corte.</p>
+        <div class="buttons">
+          <a class="btn" href="#productos">Ver productos</a>
+          <a class="btn secondary" href="#contacto">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Productos -->
+    <section id="productos">
+      <h2 class="section-title">Nuestros Productos</h2>
+      <div class="grid">
+        <!-- Producto: Carne de res -->
+        <article class="product" aria-labelledby="p1">
+          <img src="carniceria\res_arrachera.jpg" alt="Arrachera de res" />
+          <div>
+            <h3 id="p1">Arrachera (Carne de res)</h3>
+            <p>Suave y jugosa, ideal para asar o parrilla.</p>
+            <div class="price-row"><div class="price">$199 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+
+        <!-- Producto: Carnitas -->
+        <article class="product" aria-labelledby="p2">
+          <img src="carniceria\carnitas.jpg" alt="Carnitas tradicionales" />
+          <div>
+            <h3 id="p2">Carnitas tradicionales</h3>
+            <p>Preparadas a fuego lento, crujientes por fuera y jugosas por dentro.</p>
+            <div class="price-row"><div class="price">$120 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+
+        <!-- Producto: Costilla de cerdo -->
+        <article class="product" aria-labelledby="p3">
+          <img src="carniceria\costillac.jpg" alt="Costilla de cerdo" />
+          <div>
+            <h4 id="p3">Costilla de cerdo</h4>
+            <p>Perfecta para guisar o al carbón.</p>
+            <div class="price-row"><div class="price">$89 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+
+        <!-- Producto: Chorizo -->
+        <article class="product" aria-labelledby="p4">
+          <img src="carniceria\chorizo.jpg" alt="Chorizo artesanal" />
+          <div>
+            <h5 id="p4">Chorizo artesanal</h5>
+            <p>Sazonado con mezcla tradicional, ideal para tacos y guisos.</p>
+            <div class="price-row"><div class="price">$129 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+ <article class="product" aria-labelledby="p5">
+          <img src="carniceria\bisteckc.jpg" alt="Bistec de puerco" />
+          <div>
+            <h6 id="p5">Bistec de Puerco </h6>
+            <p>Sazonado con mezcla tradicional, ideal para tacos y guisos.</p>
+            <div class="price-row"><div class="price">$129 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+        <article class="product" aria-labelledby="p6">
+          <img src="carniceria\lomoc.jpg" alt="Lomo de cerdo" />
+          <div>
+            <h7 id="p6">Lomo de cerdo</h7>
+            <p>Sazonado con mezcla tradicional, ideal para tacos y guisos.</p>
+            <div class="price-row"><div class="price">$200 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+<!-- Producto: Chorizo -->
+        <article class="product" aria-labelledby="p7">
+          <img src="carniceria\codilloc.jpg" alt="Chorizo artesanal" />
+          <div>
+            <h8 id="p7">Codillo de cerdo </h8>
+            <p>Jugoso y sabroso, ideal para guisos.</p>
+            <div class="price-row"><div class="price">$90 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+
+<!-- Producto: Chorizo -->
+        <article class="product" aria-labelledby="p8">
+          <img src="carniceria\bistecr.jpg" alt="Chorizo artesanal" />
+          <div>
+            <h9 id="p8">Chorizo artesanal</h9>
+            <p>Sazonado con mezcla tradicional, ideal para tacos y guisos.</p>
+            <div class="price-row"><div class="price">$129 / kg</div><div><a href="#domicilio" class="btn" style="padding:8px 10px;font-size:0.9rem">Pedir</a></div></div>
+          </div>
+        </article>
+
+
+
+
+      </div>
+    </section>
+
+    <!-- Sección Destacado: Carnitas y Res -->
+    <section id="carnitas">
+      <h2 class="section-title">Especial: Carnitas y Cortes de Res</h2>
+      <div class="specials" role="region" aria-label="Especiales">
+        <div class="card">
+          <img src="carniceria\carnitas-tacotorro-cazo.jpg" alt="Carnitas en cazuela doradas" />
+          <h3 style="margin-top:12px">Carnitas elaboradas</h3>
+          <p>Tradición y técnica: receta de la casa, cocción lenta con toque crujiente. Ofrecemos porciones para llevar y paquetes familiares.</p>
+          <ul style="margin-top:8px;color:#444">
+            <li>Porción individual: 250 g</li>
+            <li>Familiar: 2 kg</li>
+            <li>Paquete fiesta: 5 kg (ideal para reuniones)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="carniceria\cortes.jpg"alt="Cortes finos de res" />
+          <h3 style="margin-top:12px">Cortes de Res seleccionados</h3>
+          <p>Arrachera, diezmillo, ribeye y más. Cortes mostrados listos para marinar o asar.</p>
+          <div style="margin-top:12px"><a href="#productos" class="btn">Ver todos los cortes</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicio a domicilio -->
+    <section id="domicilio">
+      <h2 class="section-title">Servicio a domicilio</h2>
+      <div style="background:#fff;padding:18px;border-radius:12px;border:1px solid var(--card-border);display:flex;flex-direction:column;gap:12px">
+        <p>Enviamos a tu casa en unidad refrigerada. Paga en efectivo, tarjeta o transferencia. Horario de envío: Lun-Sáb 8:00 - 18:00.</p>
+        <p><strong>Contacto rápido por WhatsApp:</strong> <a href="https://wa.me/524461151927">(+52) 4461151927</a></p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="https://wa.me/524461151927">Pedir ahora</a>
+          <a class="btn secondary" href="#contacto">Reservar pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto y mapa -->
+    <section id="contacto">
+      <h2 class="section-title">Contacto y ubicación</h2>
+      <div class="contact-grid">
+        <div style="background:#fff;padding:18px;border-radius:12px;border:1px solid var(--card-border)">
+          <p><strong>Dirección:</strong> Av.Belen,San Pedrito los Arcos,76148 Santiago de Queretaro, Qro.</p>
+          <p><strong>Teléfono:</strong> (+52) 4461151927</p>
+          <p><strong>Horario:</strong> Lun-Sáb 7:00 - 19:00</p>
+          <h4 style="margin-top:12px">Formulario rápido</h4>
+          <form action="#" onsubmit="alert('Gracias — formulario simulado');return false;" style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <input type="text" placeholder="Nombre" required style="padding:10px;border-radius:8px;border:1px solid var(--card-border)" />
+            <input type="tel" placeholder="Teléfono" required style="padding:10px;border-radius:8px;border:1px solid var(--card-border)" />
+            <textarea placeholder="Mensaje / Pedido" rows="4" style="padding:10px;border-radius:8px;border:1px solid var(--card-border)"></textarea>
+            <button class="btn" type="submit">Enviar</button>
+          </form>
+        </div>
+
+        <div class="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2smx!4v1761536980219!5m2!1ses-419!2smx!6m8!1m7!1srXzggdgAboYXkV6d_GMxbA!2m2!1d20.64862922792059!2d-100.4135494930169!3f209.00877741986508!4f-10.58916210023618!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div>© <strong>Carnicería El Negro</strong> · Todas las reservas de marca</div>
+        <div style="font-size:0.95rem;color:#666">Desarrollado por ortindutries</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
